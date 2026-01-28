@@ -29,6 +29,21 @@ https://drive.google.com/file/d/1geCalDn-BxHHniMBNVru4orXGQlkTRLP/view?usp=share
 ## Full Project Code : 
 https://drive.google.com/file/d/1OM6Yk2axh-7SjCcP3Hm5m1hqbMnQjjDH/view?usp=share_link
 
+## Project Structure
 
+```
+app.py                          -> Flask routes including /speech amount handling
+faceRec.py / fingerRec.py       -> face and fingerprint verification helpers
+locationRec.py                  -> mobile location verification
+feature_extraction.py / preprocess.py -> voice feature pipeline (MFCC, VAD)
+parameters.py                   -> model paths, sample rate and threshold config
+recognize_final.py / test.py    -> voice recognition scripts
+new_user_registration_final.py  -> enrollment flow for new users
+templates/                      -> Flask HTML templates
+Arduino/                        -> sketches for RFID, fingerprint and servo control
+data/embed & data/wav           -> enrolled speaker embeddings and samples
+```
 
+## Additional Documentation
 
+Detailed guides live in the [`docs/`](docs) folder - start with `docs/SETUP.md` for local development, `docs/ARCHITECTURE.md` for the codebase overview and `docs/TROUBLESHOOTING.md` if something does not work as expected.
