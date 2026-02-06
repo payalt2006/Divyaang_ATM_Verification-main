@@ -1,0 +1,19 @@
+# Dependencies and build output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.local
+.ipynb_checkpoints/
+.pytest_cache/
+*.log
+models/
+checkpoints/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
