@@ -47,3 +47,19 @@ data/embed & data/wav           -> enrolled speaker embeddings and samples
 ## Additional Documentation
 
 Detailed guides live in the [`docs/`](docs) folder - start with `docs/SETUP.md` for local development, `docs/ARCHITECTURE.md` for the codebase overview and `docs/TROUBLESHOOTING.md` if something does not work as expected.
+
+## Documentation Index
+
+| Document | Description |
+| --- | --- |
+| [docs/SETUP.md](docs/SETUP.md) | Local setup and installation |
+| [docs/USAGE.md](docs/USAGE.md) | Usage walkthrough and examples |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Architecture and data flow |
+| [docs/CONFIGURATION.md](docs/CONFIGURATION.md) | Configuration reference |
+| [docs/TESTING.md](docs/TESTING.md) | Testing guide |
+| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Deployment guide |
+| [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Common issues and fixes |
+| [docs/FAQ.md](docs/FAQ.md) | Frequently asked questions |
+| [docs/ROADMAP.md](docs/ROADMAP.md) | Project roadmap |
+| [CHANGELOG.md](CHANGELOG.md) | Changelog |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contributing guidelines |
